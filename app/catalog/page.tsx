@@ -2,59 +2,59 @@
 
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
-import { Product } from '@/lib/types' // Usando el alias @ o ajusta según tu config
-import ProductCard from '@/components/ProductCard' // Ruta corregida
-import FilterSidebar from '@/components/FilterSidebar' // Ruta corregida
+import { Product } from '@/lib/types' 
+import ProductCard from '@/components/ProductCard' 
+import FilterSidebar from '@/components/FilterSidebar' 
 
 const mockProducts: Product[] = [
   {
     id: '1',
-    nombre: 'AI Analytics Platform',
-    categoria: 'Analytics',
+    nombre: 'Plataforma de Analítica con IA',
+    categoria: 'Analítica',
     pricing: {
       precioBase: 999,
       porUsuario: 50,
       setup: 5000
     },
-    caracteristicas: ['Real-time processing', 'Predictive modeling', 'Custom dashboards'],
+    caracteristicas: ['Procesamiento en tiempo real', 'Modelado predictivo', 'Tableros personalizados'],
     requerimientos: {
       ram: '8GB',
       sistemaOperativo: 'Linux/Windows',
-      despliegue: 'Cloud'
+      despliegue: 'Nube (Cloud)'
     },
     rating: 4.5
   },
   {
     id: '2',
-    nombre: 'Cloud Storage Solution',
-    categoria: 'Storage',
+    nombre: 'Solución de Almacenamiento en la Nube',
+    categoria: 'Almacenamiento',
     pricing: {
       precioBase: 499,
       porUsuario: 10,
       setup: 1000
     },
-    caracteristicas: ['99.9% uptime', 'End-to-end encryption', 'Global CDN'],
+    caracteristicas: ['99.9% de disponibilidad', 'Cifrado de extremo a extremo', 'Red de distribución global (CDN)'],
     requerimientos: {
       ram: '4GB',
-      sistemaOperativo: 'Any',
-      despliegue: 'Cloud'
+      sistemaOperativo: 'Cualquiera',
+      despliegue: 'Nube (Cloud)'
     },
     rating: 4.2
   },
   {
     id: '3',
-    nombre: 'CRM Enterprise',
+    nombre: 'CRM Empresarial Enterprise',
     categoria: 'CRM',
     pricing: {
       precioBase: 799,
       porUsuario: 30,
       setup: 3000
     },
-    caracteristicas: ['Lead management', 'Sales automation', 'Customer insights'],
+    caracteristicas: ['Gestión de clientes potenciales', 'Automatización de ventas', 'Análisis de comportamiento del cliente'],
     requerimientos: {
       ram: '6GB',
       sistemaOperativo: 'Windows/Linux',
-      despliegue: 'On-premise/Cloud'
+      despliegue: 'Local o Nube'
     },
     rating: 4.7
   }
@@ -94,7 +94,7 @@ export default function Catalog() {
         animate={{ opacity: 1, y: 0 }}
         className="text-4xl font-bold text-center mb-8 neon-glow"
       >
-        Intelligent Catalog
+        Catálogo Inteligente
       </motion.h1>
 
       <div className="flex flex-col lg:flex-row gap-8">
@@ -120,7 +120,7 @@ export default function Catalog() {
             ))}
           </div>
           {filteredProducts.length === 0 && (
-            <p className="text-center text-gray-400 mt-8">No products found matching your criteria.</p>
+            <p className="text-center text-gray-400 mt-8">No se encontraron productos que coincidan con tu búsqueda.</p>
           )}
         </div>
       </div>
